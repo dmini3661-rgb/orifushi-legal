@@ -4,6 +4,8 @@
 
 制定日：2026年12月29日
 
+改定日：2027年1月1日
+
 | 項目 | 内容 |
 |---|---|
 | 販売事業者 | 請求があれば遅滞なく開示します。 |
@@ -25,6 +27,6 @@
 
 ## お問い合わせ先
 
-メール：[product-support@noirselection.jp](mailto:product-support@noirselection.jp)
+メール：[vivisstore.support@gmail.com](mailto:vivisstore.support@gmail.com)
 
 [おりふし手帳のサポートに戻る](index.html)

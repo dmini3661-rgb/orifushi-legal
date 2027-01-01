@@ -4,7 +4,7 @@
 
 ## お問い合わせ
 
-メール：[product-support@noirselection.jp](mailto:product-support@noirselection.jp)
+メール：[vivisstore.support@gmail.com](mailto:vivisstore.support@gmail.com)
 
 アプリの使い方は、手帳の「その他」の「使い方」にもあります。
 

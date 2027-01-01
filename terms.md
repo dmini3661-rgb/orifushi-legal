@@ -4,6 +4,8 @@
 
 制定日：2026年12月29日
 
+改定日：2027年1月1日
+
 ## 適用
 
 この規約は、おりふし手帳（以下「本アプリ」）を使うすべての方に適用されます。使い始めた時点で、この規約に同意したものとみなします。
@@ -50,6 +52,6 @@
 
 ## お問い合わせ先
 
-メール：[product-support@noirselection.jp](mailto:product-support@noirselection.jp)
+メール：[vivisstore.support@gmail.com](mailto:vivisstore.support@gmail.com)
 
 [おりふし手帳のサポートに戻る](index.html)

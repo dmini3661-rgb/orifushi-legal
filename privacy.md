@@ -4,6 +4,8 @@
 
 制定日：2026年12月29日
 
+改定日：2027年1月1日
+
 ## はじめに
 
 このポリシーでは、おりふし手帳（以下「本アプリ」）での情報の扱いを説明します。
@@ -70,6 +72,6 @@
 
 ## お問い合わせ先
 
-メール：[product-support@noirselection.jp](mailto:product-support@noirselection.jp)
+メール：[vivisstore.support@gmail.com](mailto:vivisstore.support@gmail.com)
 
 [おりふし手帳のサポートに戻る](index.html)
